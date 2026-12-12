@@ -12,5 +12,8 @@ requires-python = ">=3.11"
 dependencies = ["anthropic>=2.0"]
 keywords = ["corrective-rag", "crag", "rag", "retrieval-augmented-generation", "bm25", "claude", "anthropic", "hallucination"]
 
+[project.scripts]
+corrective-rag = "corrective_rag.cli:main"
+
 [project.urls]
 Repository = "https://github.com/NHTanvir/corrective-rag"
