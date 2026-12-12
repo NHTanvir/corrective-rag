@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "corrective-rag"
+version = "0.1.0"
+description = "Corrective RAG (CRAG) in Python: Claude grades search results, searches again if needed, and only then answers"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["anthropic>=2.0"]
+keywords = ["corrective-rag", "crag", "rag", "retrieval-augmented-generation", "bm25", "claude", "anthropic", "hallucination"]
+
+[project.urls]
+Repository = "https://github.com/NHTanvir/corrective-rag"
